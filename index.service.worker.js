@@ -4,9 +4,9 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797073518|7568632';
+const CACHE_VERSION = '1797082338|7836791';
 /** @type {string} */
-const CACHE_PREFIX = 'すまいびより 工務店びより-sw-cache-';
+const CACHE_PREFIX = 'すまいびより-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
 /** @type {string} */
 const OFFLINE_URL = 'index.offline.html';
